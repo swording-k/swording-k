@@ -26,7 +26,7 @@
 - [个人网站 / Personal Site](https://swording-k.github.io) - 我的个人作品集与工作台，围绕“宝剑”这个个人符号，展示 AI 产品、iOS 应用、浏览器交互项目和个人经历。
 - [Fit Genius](https://github.com/swording-k/fit-genius) - AI 健身训练助手，尝试把训练计划、动作分析、饮食建议和阶段复盘组织成一个更容易坚持的 iOS 体验。
 - [WorkIsland](https://github.com/qianzhu18/workisland) - macOS 桌面灵动岛，为 AI coding agent 提供实时状态展示与快捷交互；我以团队核心成员参与产品设计、功能开发与上线迭代。
-- [MemeLab](https://github.com/swording-k/WechatMemeLab) - 开源GIF表情包制作网站，整蛊好友， 可发送到微信，抖音等社交对话平台。
+- [怪相馆 / WechatMemeLab](https://github.com/swording-k/WechatMemeLab) · [网页版体验](https://swording-k.github.io/WechatMemeLab/) - 开源动态表情包创作工具，将照片和短视频变成 GIF；包含自由捏图、趣味预设与文字编辑，并探索微信小程序和 AI 创作。
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - macOS 灵动岛开源项目，当前 3.9k+ Stars；我以 Collaborator 身份加入，持续提交 PR、管理 Issues 并参与产品方向讨论。
 
 ## Open Source Signals
@@ -77,6 +77,7 @@ I work between product judgment and engineering execution. I write PRDs and code
 - [Personal Site](https://swording-k.github.io) - my portfolio and personal workbench, built around the Baojian symbol and my work across AI products, iOS apps, browser-based projects, and personal storytelling.
 - [Fit Genius](https://github.com/swording-k/fit-genius) - an AI fitness assistant that brings training plans, movement analysis, nutrition guidance, and progress review into a more adaptive iOS experience.
 - [WorkIsland](https://github.com/qianzhu18/workisland) - a macOS Dynamic Island for AI coding agents; I participate as a core team member across product design, feature development, and launch iteration.
+- [WechatMemeLab](https://github.com/swording-k/WechatMemeLab) · [Try the web app](https://swording-k.github.io/WechatMemeLab/) - an open-source GIF meme maker for photos and short videos, with playful effects, custom warping and text editing; exploring a WeChat mini program and AI creation.
 - [Atoll](https://github.com/Ebullioscopic/Atoll) - an open-source Dynamic Island for macOS with 3.9k+ Stars; I joined as a Collaborator and keep contributing PRs, managing Issues, and joining product discussions.
 
 ## Open Source Signals
